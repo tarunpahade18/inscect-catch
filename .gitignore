@@ -30,3 +30,6 @@ pnpm-debug.*
 
 # Misc
 *.log
+
+# Local animal database and captured photos
+server/data/

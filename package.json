@@ -7,20 +7,24 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "start": "expo start",
+    "server": "node server/index.cjs",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@react-native-async-storage/async-storage": "3.2.1",
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "dotenv": "^18.0.10",
     "expo": "~58.1.5",
+    "expo-camera": "~58.0.15",
     "expo-status-bar": "~58.0.6",
-    "react": "19.3.1",
-    "react-native": "0.89.1",
+    "express": "^5.3.0",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
     "react-native-safe-area-context": "^5.11.1",
-    "react-native-svg": "15.15.5"
+    "react-native-svg": "15.16.0"
   },
   "devDependencies": {
     "@types/react": "~19.3.0",
     "babel-preset-expo": "~58.0.0",
-    "typescript": "~7.1.2"
+    "typescript": "~6.0.3"
   }
 }
